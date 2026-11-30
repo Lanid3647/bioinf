@@ -1,0 +1,4 @@
+$ ./greeter.sh Danil Bogdanov FBMF01
+Welcome, Danil Bogdanov from group FBMF01!
+$ ./greeter.sh OnlyTwo
+Error: Not enough arguments provided

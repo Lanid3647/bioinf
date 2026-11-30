@@ -1,0 +1,2 @@
+alias ll='ls -lah --time-style=long-iso'
+alias rm='rm -i'

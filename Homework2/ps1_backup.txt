@@ -1,0 +1,7 @@
+Original PS1 backup:
+\u@\h:\w\$
+New PS1:
+\A \u own-prompt $
+Example:
+09:40 studfbmf01_15 own-prompt $
+Restored original PS1 afterwards.

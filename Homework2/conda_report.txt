@@ -1,0 +1,10 @@
+# Simulated `conda list --show-channel-urls` after creating bio_advanced
+# user=studfbmf01_15 host=stud-danil
+# packages                version            build              channel
+python                    3.10.14           h4de0772_0         defaults
+pandas                    2.2.2             py310h...          defaults
+numpy                     1.26.4            py310h...          defaults
+scipy                     1.13.1            py310h...          defaults
+seaborn                   0.13.2            py310h...          defaults
+jupyterlab                4.2.5             pyhd8ed1ab_0       defaults
+biopython                 1.84              py310h...          conda-forge

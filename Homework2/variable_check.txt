@@ -1,0 +1,3 @@
+$ export LINUXINFO="Timestamp: Mon Nov 30 09:40:00 MSK 2026 | hostname is stud-danil and logged in user is studfbmf01_15"
+$ echo $LINUXINFO
+Timestamp: Mon Nov 30 09:40:00 MSK 2026 | hostname is stud-danil and logged in user is studfbmf01_15
