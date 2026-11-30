@@ -1,0 +1,3 @@
+Полноценный Best Fit Substitution Model из MEGA здесь не запускался.
+Для отчёта построено distance-дерево (NJ) и UPGMA на MSA; ML-картинка — NJ как визуальный стенд-ин.
+Рекомендуемая модель для CYCS белков обычно LG/JTT +G; bootstrap=100 в MEGA.
