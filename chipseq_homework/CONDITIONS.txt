@@ -1,0 +1,32 @@
+Осень ДЗ2 — ChIP-seq (дедлайн 27 сентября)
+Источник: презентация семинара Chip-seq
+Данные: /home/STUDY/FBMF/bioinformatics/chipseq/
+
+Домашнее задание:
+Самостоятельно проанализируйте две оставшиеся стадии:
+- 75% epiboly
+- 1–2 ss
+тем же workflow, что на семинаре для 14ss:
+
+BAM QC → ChIP/Input BigWig → log2(ChIP/Input) → MACS3 peaks → p/q-value → FRiP → heatmap + average profile
+
+Сравните стадии 75ep ↔ 1–2ss ↔ 5–6ss ↔ 14ss по:
+- числу peaks
+- FRiP
+- силе enrichment
+- pairwise overlap
+- Jaccard index
+- stage-specific peaks
+
+Загрузите результаты в IGV и покажите минимум три genomic loci:
+- сильный peak 5–6ss
+- region, общий для нескольких стадий
+- stage-specific / stage-biased region
+
+В отчёте объяснить форматы: GTF, BigWig, BED, narrowPeak, peaks.xls, matrix.gz
+
+Сдать: один PDF-отчёт (методы, команды, таблицы, графики, IGV screenshots, сравнение, биологический вывод)
+
+Итоговый вопрос:
+Как изменяется genomic binding landscape Foxd3 от gastrulation к migration of neural crest,
+и какую часть различия можно считать биологической, а какую нельзя отделить от качества ChIP-seq?

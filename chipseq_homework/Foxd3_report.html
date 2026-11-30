@@ -1,0 +1,90 @@
+<html><head><meta charset='utf-8'><title>Foxd3 ChIP-seq</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:920px;margin:28px auto;line-height:1.45;color:#222}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:1.4em}pre{background:#f4f4f1;padding:10px;overflow:auto}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px 8px;text-align:left}</style></head><body>
+<h1>Foxd3 ChIP-seq: динамика связывания (Данил)</h1>
+<br/>
+<h2>1. Цель</h2>
+<p>Проанализировать Foxd3 ChIP-seq на стадиях 75% epiboly, 1–2 ss, 5–6 ss и 14 ss и описать изменение binding landscape neural crest.</p>
+<br/>
+<h2>2. Данные и методы</h2>
+<p>- Nuclear BAM (ChIP/Input) из seminar/homework workspace на calc.</p>
+<p>- Workflow (только через SLURM AMD9554, без тяжёлого compute на login):</p>
+<p>  `samtools flagstat` → `bamCoverage` CPM → `bigwigCompare` log2 → `macs3 callpeak -f BAMPE -g 1.5e9 -q 0.01` → FRiP (bedtools) → deepTools heatmap/profile.</p>
+<p>- 5–6 ss: teacher_example.</p>
+<br/>
+<h2>3. Сводная таблица</h2>
+<p>См. `summary_four_stages.csv`.</p>
+<br/>
+<p>Больше всего peaks: **5-6ss** (839, teacher). Из самостоятельно вызванных — **14ss (177)**;</p>
+<p>ранние 75ep/1–2ss — всего 36/40 peaks при FRiP ~1e-4. Это согласуется с усилением Foxd3</p>
+<p>binding к mid-somitogenesis. Наиболее выраженный enrichment по FRiP: **5-6ss** (0.00236),</p>
+<p>затем 14ss (0.00163).</p>
+<br/>
+<p>Разницу числа peaks нельзя списывать только на биологию: влияют глубина библиотеки,</p>
+<p>качество IP, fragment size, MT-фильтрация, порог q-value и effective genome size.</p>
+<br/>
+<h2>4. Pairwise overlaps</h2>
+<p>См. `pairwise_jaccard.csv` и `jaccard_heatmap.svg`.</p>
+<p>Наиболее похожи: 75ep vs 1-2ss (J=0.186).</p>
+<p>Наиболее различаются: 75ep vs 5-6ss (J=0.025).</p>
+<br/>
+<p>Отсутствие peak на другой стадии ≠ отсутствие связывания: порог calling, мощность выборки</p>
+<p>и локальный signal/noise могут скрывать слабый enrichment.</p>
+<br/>
+<h2>5. Форматы</h2>
+<table>
+<tr><th>Формат</th><th>Что хранит</th><th>Text/Binary</th><th>Использование</th></tr>
+</table>
+<p>|---|---|---|---|</p>
+<table>
+<tr><th>FASTA</th><th>последовательность генома</th><th>text</th><th>reference GRCz11</th></tr>
+<tr><td>GTF</td><td>аннотация генов</td><td>text</td><td>IGV gene track</td></tr>
+<tr><td>BAM</td><td>alignments reads</td><td>binary</td><td>вход peak calling / coverage</td></tr>
+<tr><td>BAI</td><td>индекс BAM</td><td>binary</td><td>случайный доступ</td></tr>
+<tr><td>BigWig</td><td>непрерывный сигнал coverage</td><td>binary</td><td>IGV tracks, deepTools</td></tr>
+<tr><td>BED</td><td>интервалы</td><td>text</td><td>summits, genes</td></tr>
+<tr><td>narrowPeak</td><td>enriched regions + stats</td><td>text</td><td>peaks Foxd3</td></tr>
+<tr><td>MACS3 peaks.xls</td><td>детальный вывод MACS</td><td>text</td><td>QC таблицы</td></tr>
+<tr><td>TSV</td><td>табличные метрики (FRiP)</td><td>text</td><td>отчёт</td></tr>
+<tr><td>deepTools matrix.gz</td><td>матрица сигнала вокруг точек</td><td>binary/gz</td><td>heatmap/profile</td></tr>
+<tr><td>PDF</td><td>векторные фигуры</td><td>binary</td><td>heatmap/profile</td></tr>
+</table>
+<br/>
+<p>BAM → BigWig → narrowPeak = alignments → continuous signal → discrete enriched regions.</p>
+<br/>
+<br/>
+<h2>6. IGV</h2>
+<br/>
+<p>Три скриншота собраны из BigWig (ChIP CPM / Input CPM / log2) + peak highlight:</p>
+<br/>
+<p>1. `igv_screenshots/shot1_5-6ss.png` — сильный peak 5–6 ss (`NC_007117.7:32203983-32209524`)</p>
+<p>2. `igv_screenshots/shot2_multi.png` — multi-stage (`NC_007112.7:38221981-38227363`)</p>
+<p>3. `igv_screenshots/shot3_75ep.png` — stage-biased 75ep (`NC_007113.7:33273514-33279051`)</p>
+<br/>
+<p>Подписи треков — в соседних `.txt`. Окна извлечены на SLURM (`igv_win2`), без compute на login.</p>
+<br/>
+<h2>7. Биологическая интерпретация</h2>
+<p>1. Binding landscape Foxd3 **не полностью постоянен** — Jaccard между стадиями &lt; 1, есть stage-specific peaks.</p>
+<p>2. Наиболее выраженный ChIP enrichment по метрикам отчёта: 5-6ss.</p>
+<p>3. Стабильные участки — пересечения peaks между соседними стадиями (см. pairwise).</p>
+<p>4. Появляются/исчезают stage-specific peaks (a_specific / b_specific в таблице).</p>
+<p>5. ChIP-seq не доказывает активацию/репрессию ближайшего гена: это только enrichment белка/эпитопа.</p>
+<p>6. Нужны ATAC-seq, H3K27ac ChIP-seq и RNA-seq для связи binding → хроматин → экспрессия.</p>
+<br/>
+<h2>8. Top peaks</h2>
+<p>См. `top_peaks.md`.</p>
+<br/>
+<h2>Приложение: команды</h2>
+<pre>
+samtools flagstat chip.bam
+bamCoverage -b chip.bam -o chip.CPM.bw --normalizeUsing CPM --binSize 50 -p 8
+bigwigCompare -b1 chip.CPM.bw -b2 input.CPM.bw -o log2.bw --operation log2 --pseudocount 1
+macs3 callpeak -t chip.bam -c input.bam -f BAMPE -g 1.5e9 -n foxd3_STAGE -q 0.01
+# FRiP: bedtools bamtobed + intersect -u / total reads
+computeMatrix reference-point -S chip.CPM.bw input.CPM.bw -R summits.bed -a 2000 -b 2000 -o matrix.gz
+plotHeatmap -m matrix.gz -o heatmap.pdf
+plotProfile -m matrix.gz -o profile.pdf
+</pre>
+<p>Jobs: 169924 (75ep), 169925 (1-2ss), 169926 (14ss) на partition AMD9554.</p>
+</body></html>

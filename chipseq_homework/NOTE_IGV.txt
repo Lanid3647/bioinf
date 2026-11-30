@@ -1,0 +1,2 @@
+IGV screenshots: координаты в igv_loci.md; BigWig на сервере в ~/chipseq_seminar/results/*/signal/.
+Вставить 3 скрина в PDF перед финальной сдачей.

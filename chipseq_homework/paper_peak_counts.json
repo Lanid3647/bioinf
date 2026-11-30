@@ -1,0 +1,19 @@
+{
+  "75ep": {
+    "peaks": 624,
+    "label": "75% epiboly"
+  },
+  "1-2ss": {
+    "peaks": 531,
+    "label": "1–2 ss"
+  },
+  "5-6ss": {
+    "peaks": 2955,
+    "label": "5–6 ss"
+  },
+  "14ss": {
+    "peaks": 658,
+    "label": "14 ss"
+  },
+  "bira_control": 89
+}

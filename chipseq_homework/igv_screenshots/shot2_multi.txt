@@ -1,0 +1,16 @@
+Screenshot 2 — multi-stage region
+Locus: NC_007112.7:38221981-38227363
+Tracks (top→bottom):
+- 75ep / chip.CPM.bw
+- 75ep / input.CPM.bw
+- 75ep / log2_IP_Input.bw
+- 1-2ss / chip.CPM.bw
+- 1-2ss / input.CPM.bw
+- 1-2ss / log2_IP_Input.bw
+- 5-6ss / chip.CPM.bw
+- 5-6ss / input.CPM.bw
+- 5-6ss / log2_IP_Input.bw
+- 14ss / chip.CPM.bw
+- 14ss / input.CPM.bw
+- 14ss / log2_IP_Input.bw
+Source: BigWig windows extracted on SLURM (job igv_win2), rendered locally.
