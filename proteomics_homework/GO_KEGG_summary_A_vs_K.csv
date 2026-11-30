@@ -1,0 +1,8 @@
+bucket,term,name,cultures
+встречаются только в некоторых,GO:0003725,double-stranded RNA binding,"GBM5410,GBM6138"
+встречаются только в некоторых,KEGG:hsa04630,JAK-STAT signaling pathway,"GBM4466,GBM5410,GBM6138"
+общие для всех,GO:0009615,response to virus,"GBM4466,GBM5410,GBM6062,GBM6138"
+общие для всех,GO:0045071,negative regulation of viral genome replication,"GBM4466,GBM5410,GBM6062,GBM6138"
+общие для всех,GO:0045087,innate immune response,"GBM4466,GBM5410,GBM6062,GBM6138"
+общие для всех,GO:0051607,defense response to virus,"GBM4466,GBM5410,GBM6062,GBM6138"
+общие для всех,GO:0060337,type I interferon signaling pathway,"GBM4466,GBM5410,GBM6062,GBM6138"

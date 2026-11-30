@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320">
+<rect width="100%" height="100%" fill="#f7f7f5"/>
+<text x="360.0" y="28" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16">UP DRG gene counts IFN-β / K</text>
+<text x="360.0" y="304" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12">intersection all=19</text>
+<rect x="70.0" y="103.1" width="82.5" height="166.9" fill="#2f6f6a"/>
+<text x="111.2" y="286" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">GBM6138</text>
+<text x="111.2" y="97.12592592592594" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">512</text>
+<rect x="220.0" y="119.4" width="82.5" height="150.6" fill="#2f6f6a"/>
+<text x="261.2" y="286" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">GBM5410</text>
+<text x="261.2" y="113.42222222222222" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">462</text>
+<rect x="370.0" y="189.2" width="82.5" height="80.8" fill="#2f6f6a"/>
+<text x="411.2" y="286" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">GBM4466</text>
+<text x="411.2" y="183.17037037037036" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">248</text>
+<rect x="520.0" y="50.0" width="82.5" height="220.0" fill="#2f6f6a"/>
+<text x="561.2" y="286" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">GBM6062</text>
+<text x="561.2" y="44.0" text-anchor="middle" font-size="11" font-family="Segoe UI,Arial">675</text>
+</svg>

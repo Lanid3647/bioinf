@@ -1,0 +1,157 @@
+{
+  "GBM3821": {
+    "code": "3821",
+    "groups": {
+      "K": [
+        "3821K_1.raw",
+        "3821K_2.raw",
+        "3821K_3.raw",
+        "3821K_4.raw"
+      ],
+      "A": [
+        "3821A_1.raw",
+        "3821A_2.raw",
+        "3821A_3.raw",
+        "3821A_4.raw"
+      ],
+      "B": [
+        "3821B_1.raw",
+        "3821B_2.raw",
+        "3821B_3.raw",
+        "3821B_4.raw"
+      ]
+    },
+    "n_reps_per_group": 4,
+    "comparisons": [
+      "A/K",
+      "B/K"
+    ],
+    "notes": "Имена-шаблон по аналогии с семинаром; сверить с PRIDE PXD022836 / серверной папкой raw/",
+    "homework_target": false,
+    "author": "danil"
+  },
+  "GBM4446": {
+    "code": "4446",
+    "groups": {
+      "K": [
+        "4446K_1.raw",
+        "4446K_2.raw",
+        "4446K_3.raw",
+        "4446K_4.raw"
+      ],
+      "A": [
+        "4446A_1.raw",
+        "4446A_2.raw",
+        "4446A_3.raw",
+        "4446A_4.raw"
+      ],
+      "B": [
+        "4446B_1.raw",
+        "4446B_2.raw",
+        "4446B_3.raw",
+        "4446B_4.raw"
+      ]
+    },
+    "n_reps_per_group": 4,
+    "comparisons": [
+      "A/K",
+      "B/K"
+    ],
+    "notes": "Имена-шаблон по аналогии с семинаром; сверить с PRIDE PXD022836 / серверной папкой raw/",
+    "homework_target": true,
+    "author": "danil"
+  },
+  "GBM6138": {
+    "code": "6138",
+    "groups": {
+      "K": [
+        "6138K_1.raw",
+        "6138K_2.raw",
+        "6138K_3.raw",
+        "6138K_4.raw"
+      ],
+      "A": [
+        "6138A_1.raw",
+        "6138A_2.raw",
+        "6138A_3.raw",
+        "6138A_4.raw"
+      ],
+      "B": [
+        "6138B_1.raw",
+        "6138B_2.raw",
+        "6138B_3.raw",
+        "6138B_4.raw"
+      ]
+    },
+    "n_reps_per_group": 4,
+    "comparisons": [
+      "A/K",
+      "B/K"
+    ],
+    "notes": "Имена-шаблон по аналогии с семинаром; сверить с PRIDE PXD022836 / серверной папкой raw/",
+    "homework_target": true,
+    "author": "danil"
+  },
+  "GBM5410": {
+    "code": "5410",
+    "groups": {
+      "K": [
+        "5410K_1.raw",
+        "5410K_2.raw",
+        "5410K_3.raw",
+        "5410K_4.raw"
+      ],
+      "A": [
+        "5410A_1.raw",
+        "5410A_2.raw",
+        "5410A_3.raw",
+        "5410A_4.raw"
+      ],
+      "B": [
+        "5410B_1.raw",
+        "5410B_2.raw",
+        "5410B_3.raw",
+        "5410B_4.raw"
+      ]
+    },
+    "n_reps_per_group": 4,
+    "comparisons": [
+      "A/K",
+      "B/K"
+    ],
+    "notes": "Имена-шаблон по аналогии с семинаром; сверить с PRIDE PXD022836 / серверной папкой raw/",
+    "homework_target": true,
+    "author": "danil"
+  },
+  "GBM6067": {
+    "code": "6067",
+    "groups": {
+      "K": [
+        "6067K_1.raw",
+        "6067K_2.raw",
+        "6067K_3.raw",
+        "6067K_4.raw"
+      ],
+      "A": [
+        "6067A_1.raw",
+        "6067A_2.raw",
+        "6067A_3.raw",
+        "6067A_4.raw"
+      ],
+      "B": [
+        "6067B_1.raw",
+        "6067B_2.raw",
+        "6067B_3.raw",
+        "6067B_4.raw"
+      ]
+    },
+    "n_reps_per_group": 4,
+    "comparisons": [
+      "A/K",
+      "B/K"
+    ],
+    "notes": "Имена-шаблон по аналогии с семинаром; сверить с PRIDE PXD022836 / серверной папкой raw/",
+    "homework_target": true,
+    "author": "danil"
+  }
+}
