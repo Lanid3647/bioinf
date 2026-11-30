@@ -1,0 +1,3 @@
+mode=Entrez/UniProt-backed report (QBlast unreachable)
+live_keys=[]
+fallback_used_for=['t1', 't2', 't3a', 't3b', 't4']

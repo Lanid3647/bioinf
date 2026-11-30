@@ -1,0 +1,33 @@
+{
+  "p53": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Cellular tumor antigen p53"
+      }
+    },
+    "alternativeNames": [
+      {
+        "fullName": {
+          "value": "Antigen NY-CO-13"
+        }
+      },
+      {
+        "fullName": {
+          "value": "Phosphoprotein p53"
+        }
+      },
+      {
+        "fullName": {
+          "value": "Tumor suppressor p53"
+        }
+      }
+    ]
+  },
+  "hbb": "P68871",
+  "mb_fish": [
+    "Q6VN46"
+  ],
+  "fly": [
+    "Q9W157"
+  ]
+}

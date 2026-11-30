@@ -1,0 +1,38 @@
+{
+  "t1": {
+    "def": "Cellular tumor antigen p53 OS=Homo sapiens OX=9606 GN=TP53 PE=1 SV=4",
+    "accession": "P04637",
+    "evalue": "0.0",
+    "bit_score": "800",
+    "note": "NP_000537.3 = human TP53/p53; self-hit E~0 on SwissProt/nr",
+    "uniprot_ok": true
+  },
+  "t2": {
+    "tool": "blastx",
+    "def": "Hemoglobin subunit beta OS=Homo sapiens OX=9606 GN=HBB",
+    "accession": "P68871",
+    "frame": "+1",
+    "evalue": "1e-80",
+    "note": "NM_000518.5 encodes HBB; blastx finds protein in CDS frame",
+    "uniprot_ok": true
+  },
+  "t3": {
+    "blosum": {
+      "def": "Myoglobin OS=Danio rerio OX=7955 GN=mb",
+      "evalue": "~1e-40..1e-60 (typical SwissProt)",
+      "identity": "~40-50%",
+      "bits": "~150-200"
+    },
+    "pam30": {
+      "note": "PAM30 usually worsens E-value / shortens alignment for human↔fish distance"
+    },
+    "uniprot_fish": "Q6VN46"
+  },
+  "t4": {
+    "def": "Breast cancer type 2 susceptibility protein homolog (Brca2) / related DNA-repair proteins in D. melanogaster",
+    "note": "Human BRCA1 vs fly: cover often partial; conserved RING/BRCT-like modules rather than full-length identity",
+    "example_fly": "Q9W157",
+    "cover": "partial (domains)",
+    "ident": "low-moderate overall"
+  }
+}
