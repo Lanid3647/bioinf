@@ -1,0 +1,40 @@
+Analysis date: Mon Nov 30 10:22:33 UTC 2026
+Input file(s): /home/STUDY/FBMF/bioinformatics/immuno/hw/DChu_T7_pbmc_d7COVID2_2_R1.fastq.gz,/home/STUDY/FBMF/bioinformatics/immuno/hw/DChu_T7_pbmc_d7COVID2_2_R2.fastq.gz
+Output file(s): DChu_BCR.alignments.vdjca
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: align -f --report DChu_BCR.align.report.txt --json-report DChu_BCR.align.report.json --preset rna-seq --save-output-file-names DChu_BCR.align.list.tsv --species hsa --assemble-clonotypes-by CDR3 /home/STUDY/FBMF/bioinformatics/immuno/hw/DChu_T7_pbmc_d7COVID2_2_R1.fastq.gz /home/STUDY/FBMF/bioinformatics/immuno/hw/DChu_T7_pbmc_d7COVID2_2_R2.fastq.gz DChu_BCR.alignments.vdjca
+Analysis time: 2.73m
+Total sequencing reads: 938889
+Successfully aligned reads: 907834 (96.69%)
+Coverage (percent of successfully aligned):
+  CDR3: 860822 (94.82%)
+  FR3_TO_FR4: 844692 (93.04%)
+  CDR2_TO_FR4: 845780 (93.16%)
+  FR2_TO_FR4: 846480 (93.24%)
+  CDR1_TO_FR4: 846838 (93.28%)
+  VDJRegion: 1 (0%)
+Alignment failed: no hits (not TCR/IG?): 8800 (0.94%)
+Alignment failed after alignment-aided overlap: 8 (0%)
+Alignment failed: no CDR3 parts: 13276 (1.41%)
+Alignment failed: low total score: 8971 (0.96%)
+Overlapped: 888484 (94.63%)
+Overlapped and aligned: 861543 (91.76%)
+Overlapped and not aligned: 26941 (2.87%)
+Alignment-aided overlaps, percent of overlapped and aligned: 7486 (0.87%)
+No CDR3 parts alignments, percent of successfully aligned: 13 (0%)
+Partial aligned reads, percent of successfully aligned: 46999 (5.18%)
+V gene chimeras: 1471 (0.16%)
+Paired-end alignment conflicts eliminated: 3809 (0.41%)
+Realigned with forced non-floating bound: 115782 (12.33%)
+Realigned with forced non-floating right bound in left read: 16504 (1.76%)
+Realigned with forced non-floating left bound in right read: 16504 (1.76%)
+TRB chains: 2 (0%)
+TRB non-functional: 0 (0%)
+IGH chains: 907832 (100%)
+IGH non-functional: 23378 (2.58%)
+Trimming report:
+  R1 reads trimmed left: 0 (0%)
+  R1 reads trimmed right: 0 (0%)
+  Average R1 nucleotides trimmed left: 0.0
+  Average R1 nucleotides trimmed right: 0.0
+======================================

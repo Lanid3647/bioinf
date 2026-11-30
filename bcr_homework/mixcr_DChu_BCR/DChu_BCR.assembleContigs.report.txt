@@ -1,0 +1,20 @@
+Analysis date: Mon Nov 30 10:26:33 UTC 2026
+Input file(s): DChu_BCR.clna
+Output file(s): DChu_BCR.contigs.clns
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: assembleContigs -f --report DChu_BCR.assembleContigs.report.txt --json-report DChu_BCR.assembleContigs.report.json DChu_BCR.clna DChu_BCR.contigs.clns
+Analysis time: 38.8s
+Initial clonotype count: 49075
+Final clonotype count: 49075 (100%)
+Canceled assemblies: 0 (0%)
+Clones filtered out after assemble: -24 (-0.05%)
+Number of premature termination assembly events, percent of number of initial clonotypes: 24.0 (0.05%)
+Longest contig length: 581
+Clustered variants: 0 (0%)
+Reads in clustered variants: 0.0 (0%)
+Reads in divided (newly created) clones: 0.0 (0%)
+Clones with ambiguous letters in splitting region: 0 (0%)
+Reads in clones with ambiguous letters in splitting region: 0.0 (0%)
+Average number of ambiguous letters per clone with ambiguous letters in splitting region: NaN
+Clones combined after clustering: 0 (0%)
+======================================

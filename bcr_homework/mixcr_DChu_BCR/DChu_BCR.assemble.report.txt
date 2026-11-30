@@ -1,0 +1,29 @@
+Analysis date: Mon Nov 30 10:25:42 UTC 2026
+Input file(s): DChu_BCR.extended.vdjca
+Output file(s): DChu_BCR.clna
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: assemble -f --report DChu_BCR.assemble.report.txt --json-report DChu_BCR.assemble.report.json DChu_BCR.extended.vdjca DChu_BCR.clna
+Analysis time: 33.36s
+Final clonotype count: 49075
+Reads used in clonotypes, percent of total: 767814 (81.78%)
+Average number of reads per clonotype: 15.65
+Reads dropped due to the lack of a clone sequence, percent of total: 46759 (4.98%)
+Reads dropped due to a too short clonal sequence, percent of total: 6 (0%)
+Reads dropped due to low quality, percent of total: 160 (0.02%)
+Reads dropped due to failed mapping, percent of total: 73110 (7.79%)
+Reads dropped with low quality clones, percent of total: 1809 (0.19%)
+Aligned reads processed: 860866
+Reads used in clonotypes before clustering, percent of total: 785781 (83.69%)
+Number of reads used as a core, percent of used: 728266 (92.68%)
+Mapped low quality reads, percent of used: 57515 (7.32%)
+Reads clustered in PCR error correction, percent of used: 17967 (2.29%)
+Reads pre-clustered due to the similar VJC-lists, percent of used: 0 (0%)
+Clonotypes dropped as low quality: 1636
+Clonotypes eliminated by PCR error correction: 7608
+Clonotypes pre-clustered due to the similar VJC-lists: 0
+Clones dropped in post filtering: 0 (0%)
+Reads dropped in post filtering: 0.0 (0%)
+Reads filtered by tag prefix: 0 (0%)
+IGH chains: 49075 (100%)
+IGH non-functional: 2354 (4.8%)
+======================================

@@ -1,0 +1,2 @@
+n_clonotypes,total_count,shannon,top10_fraction,top_cdr3,columns_sample
+49075,767814.0,9.329561561980265,0.055773924413985675,CARDRRTGLWSGYGYMDVW,"cloneId,readCount,readFraction,targetSequences,targetQualities,allVHitsWithScore,allDHitsWithScore,allJHitsWithScore,allCHitsWithScore,allVAlignments,allDAlignments,allJAlignments,allCAlignments,nSeqFR1,minQualFR1"

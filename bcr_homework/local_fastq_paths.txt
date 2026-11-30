@@ -1,0 +1,2 @@
+d:\Projects\МФТИ\8-14.11\BCR_homework\DChu_T7_pbmc_d7COVID2_2_R1.fastq\DChu_T7_pbmc_d7COVID2_2_R1.fastq
+d:\Projects\МФТИ\8-14.11\BCR_homework\DChu_T7_pbmc_d7COVID2_2_R2.fastq\DChu_T7_pbmc_d7COVID2_2_R2.fastq

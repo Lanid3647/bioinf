@@ -1,0 +1,15 @@
+Analysis date: Mon Nov 30 10:25:35 UTC 2026
+Input file(s): DChu_BCR.passembled.2.vdjca
+Output file(s): DChu_BCR.extended.vdjca
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: extend -f --report DChu_BCR.extend.report.txt --json-report DChu_BCR.extend.report.json DChu_BCR.passembled.2.vdjca DChu_BCR.extended.vdjca
+Analysis time: 6.9s
+Extended alignments count: 0 (0%)
+V extensions total: 0 (0%)
+V extensions with merged targets: 0 (0%)
+J extensions total: 0 (0%)
+J extensions with merged targets: 0 (0%)
+V+J extensions: 0 (0%)
+Mean V extension length: NaN
+Mean J extension length: NaN
+======================================

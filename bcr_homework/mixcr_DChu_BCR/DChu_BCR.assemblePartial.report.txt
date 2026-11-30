@@ -1,0 +1,42 @@
+Analysis date: Mon Nov 30 10:25:17 UTC 2026
+Input file(s): DChu_BCR.alignments.vdjca
+Output file(s): DChu_BCR.passembled.1.vdjca
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: assemblePartial -f --report DChu_BCR.assemblePartial.report.txt --json-report DChu_BCR.assemblePartial.report.json DChu_BCR.alignments.vdjca DChu_BCR.passembled.1.vdjca
+Analysis time: 8.95s
+Total alignments analysed: 907834
+Number of output alignments: 907734 (99.99%)
+Alignments already with CDR3 (no overlapping is performed): 862436 (95%)
+Successfully overlapped alignments: 22 (0%)
+Left parts with too small N-region (failed to extract k-mer): 11485 (1.27%)
+Extracted k-mer diversity: 136535
+Dropped due to wildcard in k-mer: 0 (0%)
+Dropped due to too short NRegion parts in overlap: 245 (0.03%)
+Dropped overlaps with empty N region due to no complete NDN coverage: 0 (0%)
+Number of left-side alignments: 23577 (2.6%)
+Number of right-side alignments: 17927 (1.97%)
+Complex overlaps: 0 (0%)
+Over-overlaps: 0 (0%)
+Partial alignments written to output: 45276 (4.99%)
+======================================
+Analysis date: Mon Nov 30 10:25:26 UTC 2026
+Input file(s): DChu_BCR.passembled.1.vdjca
+Output file(s): DChu_BCR.passembled.2.vdjca
+Version: 4.7.0; built=Wed Aug 07 19:19:48 UTC 2024; rev=976ba14139; lib=repseqio.v5.1
+Command line arguments: assemblePartial -f --report DChu_BCR.assemblePartial.report.txt --json-report DChu_BCR.assemblePartial.report.json DChu_BCR.passembled.1.vdjca DChu_BCR.passembled.2.vdjca
+Analysis time: 8.69s
+Total alignments analysed: 907734
+Number of output alignments: 907603 (99.99%)
+Alignments already with CDR3 (no overlapping is performed): 862458 (95.01%)
+Successfully overlapped alignments: 0 (0%)
+Left parts with too small N-region (failed to extract k-mer): 11484 (1.27%)
+Extracted k-mer diversity: 136513
+Dropped due to wildcard in k-mer: 0 (0%)
+Dropped due to too short NRegion parts in overlap: 222 (0.02%)
+Dropped overlaps with empty N region due to no complete NDN coverage: 0 (0%)
+Number of left-side alignments: 23474 (2.59%)
+Number of right-side alignments: 17876 (1.97%)
+Complex overlaps: 0 (0%)
+Over-overlaps: 0 (0%)
+Partial alignments written to output: 45145 (4.97%)
+======================================

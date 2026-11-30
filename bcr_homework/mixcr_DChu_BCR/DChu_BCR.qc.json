@@ -1,0 +1,14 @@
+[ {
+  "step" : "assemble",
+  "status" : "OK",
+  "check" : {
+    "type" : "AlignmentsDroppedLowQuality",
+    "upper" : 0.2,
+    "middle" : 0.1,
+    "label" : "Alignments dropped due to low sequence quality"
+  },
+  "payload" : {
+    "printedValue" : "0.02%",
+    "value" : 1.704181742461925E-4
+  }
+} ]
